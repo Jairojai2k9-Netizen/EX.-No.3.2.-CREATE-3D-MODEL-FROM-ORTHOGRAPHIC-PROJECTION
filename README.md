@@ -1,50 +1,44 @@
-# EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
-## AIM:
-To create a 3D model from given orthographic projection.
+EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
 
-## REQUIREMENTS:
-1. Autodesk fusion 360
-2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+AIM
 
-## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+To develop a three-dimensional solid model by using the given orthographic views as a reference in Autodesk Fusion 360.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+REQUIREMENTS
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+1. Autodesk Fusion 360 software.
+2. Windows 10 operating system.
+3. 16 GB RAM (integrated graphics with 1 GB or more recommended).
+4. Internet connection with a minimum download speed of 2.5 Mbps and upload speed of 500 Kbps.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+PROCEDURE
 
-5.	Use inspect feature to measure the dimensions of sketch.
+1. Start Autodesk Fusion 360 and open a new design. Choose the Create Sketch command from the Sketch toolbar to enter the sketching workspace.
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+2. Select the appropriate reference plane on which the initial profile will be drawn, based on the orientation of the given orthographic projection.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+3. Use the available sketching commands, including Line, Circle, Arc, Rectangle and Polygon, to reproduce the required shape from the given drawing.
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+4. Make the necessary changes to the initial sketch using editing features such as Trim, Mirror and Move. These commands help refine the geometry and maintain the correct shape.
 
-7.	Use extrude option to convert 3D model from sketch
+5. Select the Inspect option to check the measurements of the sketch and verify that the dimensions match the given orthographic drawing.
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+6. After completing the required profile, click Finish Sketch to exit the sketching environment.
 
+7. Apply the Extrude command to transform the selected 2D sketch profile into a three-dimensional solid. Enter the required extrusion distance to obtain the desired shape.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+8. Once the 3D model is completed, change to the Drawing workspace and prepare the engineering drawing sheet. Generate and arrange the necessary views according to ISO standards.
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+INPUT
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+<img width="1155" height="807" alt="Screenshot 2026-12-06 181140" src="https://github.com/user-attachments/assets/5b4a084b-62ae-41fb-9a6b-f77134e2ea3f" />
 
-## OUTPUT:
+OUTPUT
 
-## RESULT:
-Thus, 3D model is created from orthographic projection.
+<img width="887" height="615" alt="Screenshot 2026-12-08 182645" src="https://github.com/user-attachments/assets/a2199adf-3be6-4195-8bc9-2d1f990bc53c" />
 
+The completed 3D solid model developed from the given orthographic projection.
 
+RESULT
 
+Thus, the given orthographic drawing was successfully interpreted and converted into a three-dimensional solid model using Autodesk Fusion 360 software.
